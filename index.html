@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HealthScan | Professional Medical Image Registry</title>
+
+    <!-- Premium Google Fonts Stack -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome 6 for modern iconography -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Production Stylesheet (SCSS Folder) -->
+    <link rel="stylesheet" href="scss/style.css">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+
+    <meta name="description" content="Secure, high-performance medical image registry dashboard.">
+</head>
+
+<body>
+
+    <!-- UX Element: Mobile Sidebar Blur Overlay -->
+    <div id="mobileOverlay" class="mobile-overlay" style="display: none;"></div>
+
+    <!-- UI Component: Interactive Mobile Nav Trigger -->
+    <button id="mobileNavToggle" class="mobile-nav-toggle" aria-label="Toggle Navigation Menu">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <div class="dashboard-container">
+        <!-- Sidebar Navigation (Control Center) -->
+        <aside id="sidebar" class="sidebar">
+            <header class="sidebar-header">
+                <i class="fas fa-heart-pulse"> <span class="logo-text">HealthScan</span></i>
+
+            </header>
+
+            <nav class="sidebar-menu">
+                <div class="menu-label">Medical Registry</div>
+                <ul role="menubar">
+                    <li>
+                        <a href="#" class="filter-btn active" data-category="All" role="menuitem">
+                            <i class="fas fa-th-large" aria-hidden="true"></i> Global View
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="filter-btn" data-category="X-ray" role="menuitem">
+                            <i class="fas fa-x-ray" aria-hidden="true"></i> Radiography
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="filter-btn" data-category="MRI" role="menuitem">
+                            <i class="fas fa-brain" aria-hidden="true"></i> MRI Resonance
+                        </a>
+                    </li>
+                    <li>
+                        <a href="#" class="filter-btn" data-category="Report" role="menuitem">
+                            <i class="fas fa-file-medical" aria-hidden="true"></i> Medical Reports
+                        </a>
+                    </li>
+                </ul>
+            </nav>
+
+            <footer class="sidebar-footer">
+                <a href="admin.html" class="admin-link">
+                    <i class="fas fa-gear" aria-hidden="true"></i>
+                    <span>Management Panel</span>
+                </a>
+            </footer>
+        </aside>
+
+        <!-- Main Display Engine -->
+        <main class="main-content">
+            <header class="main-header">
+                <div class="header-info">
+                    <h1 id="currentCategoryTitle">All Scans</h1>
+                    <p>Standardized diagnostic imaging database.</p>
+                </div>
+
+                <div class="user-profile">
+                    <div class="profile-text">
+                        <span class="name">Dr. Sarah Mitchell</span>
+                        <span class="role">Chief Pathologist</span>
+                    </div>
+                    <div class="avatar">SM</div>
+                </div>
+            </header>
+
+            <!-- Grid Display Area -->
+            <div id="frontendGalleryGrid" class="gallery-grid" aria-live="polite">
+                <!-- Records injected via app.js -->
+                <div class="empty-state" style="text-align: center; width: 100%; padding: 4rem; grid-column: 1/-1;">
+                    <i class="fas fa-database" style="font-size: 4rem; color: #cbd5e1; margin-bottom: 1.5rem;"></i>
+                    <h2 style="color: #64748b; font-weight: 800;">Registry Empty</h2>
+                    <p style="color: #94a3b8;">Welcome to the health scan archive. No diagnostic records found.</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <!-- Application Controller -->
+    <script src="js/app.js"></script>
+</body>
+
+</html>

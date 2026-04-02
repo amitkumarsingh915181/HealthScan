@@ -1,0 +1,9 @@
+{
+  "name": "healthscan-medical-portal",
+  "version": 2,
+  "public": true,
+  "rewrites": [
+    { "source": "/admin", "destination": "/admin.html" },
+    { "source": "/", "destination": "/index.html" }
+  ]
+}
